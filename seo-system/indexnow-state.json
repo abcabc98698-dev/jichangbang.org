@@ -2,7 +2,7 @@
   "host": "jichangbang.org",
   "key": "90bda009942249abab9bf96226f47779",
   "keyLocation": "https://jichangbang.org/90bda009942249abab9bf96226f47779.txt",
-  "lastSubmissionTime": "2026-11-23T10:15:14.762Z",
+  "lastSubmissionTime": "2026-11-30T11:00:05.922Z",
   "trackedUrls": {
     "https://jichangbang.org/": "initial_seed",
     "https://jichangbang.org/recommend/": "2026-11-16T08:58:54.462Z",
@@ -81,7 +81,9 @@
     "https://jichangbang.org/wiki/firefly": "2026-11-16T08:58:54.463Z",
     "https://jichangbang.org/reviews/firefly": "2026-11-16T08:58:54.463Z",
     "https://jichangbang.org/wiki/shanyue": "2026-11-23T10:15:14.761Z",
-    "https://jichangbang.org/reviews/shanyue": "2026-11-23T10:15:14.762Z"
+    "https://jichangbang.org/reviews/shanyue": "2026-11-23T10:15:14.762Z",
+    "https://jichangbang.org/wiki/shandianshu": "2026-11-30T11:00:05.922Z",
+    "https://jichangbang.org/reviews/shandianshu": "2026-11-30T11:00:05.922Z"
   },
   "history": [
     {
@@ -284,6 +286,14 @@
       "urls": [
         "https://jichangbang.org/wiki/shanyue",
         "https://jichangbang.org/reviews/shanyue"
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T11:00:05.922Z",
+      "submittedCount": 2,
+      "urls": [
+        "https://jichangbang.org/wiki/shandianshu",
+        "https://jichangbang.org/reviews/shandianshu"
       ]
     }
   ]
